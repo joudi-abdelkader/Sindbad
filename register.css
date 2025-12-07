@@ -1,0 +1,47 @@
+/* Global Styles */
+body {
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Centered Form Container */
+  .form-container {
+    max-width: 400px;
+    width: 100%;
+    background-color: #e4e2e2;
+  }
+  
+  /* Optional: Adjust the input placeholder styling */
+  ::placeholder {
+    color: #888;
+  }
+  
+  /* Button Styling Override (if you want to match your registration style) */
+  .btn-primary {
+    background-color: #0C4F86;
+    border: none;
+  }
+  .btn-primary:hover {
+    background-color: #09476a;
+  }
+  
+  /* Headings */
+  h3 {
+    color: #0C4F86;
+  }
+.link1{
+    text-decoration: none;
+    color:  #4682B4;
+}  
+ .error-msg{
+  margin: 10px 0;
+  display: block;
+  background-color: #0C4F86;
+  color: #eee;
+  border-radius: 5px;
+  font-size: 20px;
+  padding: 10px;
+}

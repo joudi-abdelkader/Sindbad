@@ -1,0 +1,170 @@
+/* Reset and Box Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+  }
+  
+  /* Apply background gradient and color for host pages */
+  body.hosthome,
+  body.hostprofile,body.host_rooms {
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    color: #eee;
+    min-height: 100vh;
+  }
+  
+  /* Custom styles for headings and text */
+  h1, h2, h3 {
+    font-weight: bold;
+  }
+  
+  /* Customize link colors inside buttons (if needed) */
+  a {
+    text-decoration: none;
+  }
+  
+ 
+  
+
+  
+  /* -----------------------------------------------hostreservation css----------------------------------------- */
+  /* Global Styles */
+  body.reservation,body.hostearning {
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    color: #eee;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+  }
+  /* Reservation Container */
+  .reservation-container {
+    padding: 2rem 1rem;
+  }
+  
+  .reservation-container h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  /* Reservation Card Customization */
+  .card.reservation-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 8px;
+    color: #eee;
+  }
+  
+  .card.reservation-card h5 {
+    color: #fff;
+  }
+  
+  .card.reservation-card p {
+    color: #ddd;
+  }
+  /*------------------------------------------------------------ earning css ------------------------------------- */
+
+ 
+  .earnings-container {
+    padding: 2rem 1rem;
+  }
+  
+  
+  .earnings-container h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .card.earnings-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 8px;
+    color: #eee; 
+  }
+  
+  
+  .card.earnings-card h2,
+  .card.earnings-card h3 {
+    color: #fff; 
+  }
+  
+  /* Paragraph text color in the card */
+  .card.earnings-card p {
+    color: #ddd; /* Slightly lighter text color for info */
+  }
+  
+  /* ---------------------------------------------------host registration----------------------------------------- */
+  /* Blue Gradient Background & Basic Page Setup */
+body.host-signup, body.host-request {
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    color: #eee;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+  }
+  
+  /* Card for the Form */
+  .host-form-card {
+    background-color: #e4e2e2; /* Translucent to see gradient behind */
+    border: none;
+    border-radius: 8px;
+  }
+  
+  /* Text Colors Inside Card */
+  .host-form-card .form-label {
+    color: #09476a;
+  }
+  
+  .host-form-card h3 {
+    color: #0C4F86;
+  }
+  
+  .btn.btn-primary {
+    border: none !important;
+    background-color: #eee !important;
+    color: #0C4F86 !important;
+  }
+  
+  .btn.btn-primary:hover {
+    background-color: #0C4F86 !important;
+    color: #eee !important;
+    
+  }
+  .btn.btn-light {
+    background-color: #0C4F86 !important;
+    border: none !important;
+    color: #eee !important;
+  }
+  
+  .btn.btn.btn-light:hover {
+    background-color:   #92C2D8 !important;
+    color: #09476a !important;
+  }
+
+
+  .btn.btn-primary.pro {
+    border: none !important;
+    background-color: #0C4F86 !important;
+    color: #eee !important;
+  }
+  
+  .btn.btn-primary.pro:hover {
+    background-color: #092F4E !important;
+    color:#eee !important;
+    
+    
+  }
+  
+  
+
+
+
+
+
+  /* ------------------------------------------- */
+  

@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+  }
+  body.traveler-signup {
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    color: #eee;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+  }
+  
+  /* Card for the Form */
+  .traveler-form-card {
+    background-color: #e4e2e2; /* Translucent to see gradient behind */
+    border: none;
+    border-radius: 8px;
+  }
+  
+  /* Text Colors Inside Card */
+  .traveler-form-card .form-label {
+    color: #09476a;
+  }
+  
+  .-form-card h3 {
+    color: #0C4F86;
+  }
+  
+  /* Customize Bootstrap's Primary Button */
+  .btn.btn-light {
+    background-color: #0C4F86 !important;
+    border: none !important;
+    color: #eee !important;
+  }
+  
+  .btn.btn.btn-light:hover {
+    background-color:   #92C2D8 !important;
+    color: #09476a !important;
+  }
+  /* --------------------------------------------home page ----------------------------------------------------- */
+  html, body {
+    height: 100%;
+  }
+  body.traveler-home,body.search-host-page {
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    margin: 0;
+  }
+  
+  h1, h2, h3 {
+    font-weight: bold;
+  }
+  
+  /* Customize link colors inside buttons (if needed) */
+  a {
+    text-decoration: none;
+  }
+  
+  /* Navbar link active state */
+  .navbar-nav .nav-link.active {
+    color: #92C2D8;
+  }
+  
+  /* Button overrides */
+  .btn-primary {
+    border: none !important;
+    background-color: #eee !important;
+    color: #0C4F86 !important;
+  }
+  
+ .btn-primary:hover {
+    background-color: #0C4F86 !important;
+    color: #eee !important;
+    
+  }
+
+  /* ---------------------------------search page-------------------------------------------------- */
+  
+  /* Reset & Box‑Sizing */
+
+/* Search bar */
+.search-bar .form-control {
+  border-radius: 4px 0 0 4px;
+}
+.search-bar .btn-light {
+  border-radius: 0 4px 4px 0;
+}
+
+
+
+/* Filters */
+.filter-group {
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.filter-group .form-select {
+  min-width: 150px;
+  max-width: 180px;
+}
+
+/* Host cards */
+.search-card {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 8px;
+  color: #eee;
+}
+.host-img-placeholder {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto;
+  background: #ddd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+}
+
+/* Footer */
+.footer {
+  background-color: #092F4E;
+  color: #eee;
+}
+
+
+
+/* -------------------------------------------------trip info and stya and pay ------------------------------------------- */
+/* --- My Bookings page background --- */
+body.bookings-page,body.pay-stay-page {
+  background: linear-gradient(to right, #0C4F86, #92C2D8);
+}
+
+/* Container behind all cards */
+.bookings-page .container {
+  max-width: 800px;
+}
+
+/* Individual booking cards */
+.booking-card,.pay-card {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: none;
+  border-radius: 8px;
+  color: #eee;
+}
+.booking-card p {
+  margin-bottom: 0.75rem;
+}
+
+
+
+
+/* -----------------------------request stay----------------------------------------- */
+
+body.request{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #092F4E, #92C2D8) fixed !important;
+  color: white;
+}
+
+.card.bg-transparent {
+  background: transparent !important;
+}
+.card.calendar {
+  background: white;
+  color: black;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+.ui-datepicker td.booked a,
+.ui-datepicker td.booked span {
+  background: #ADD8E6 !important;
+  color:      #004080 !important;
+  pointer-events: none;
+}
+
+
+.ui-datepicker td.range a {
+  background: #92C2D8 !important;
+  color:      #fff !important;
+}
+/* -----------------------------------------------------------css for confirm stay --------------------- */
+
+

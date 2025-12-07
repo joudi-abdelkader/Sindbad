@@ -1,0 +1,45 @@
+/* Reset & base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  html, body{
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    color: #fff;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  
+ 
+  .hero {
+    height: 60vh;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero h1, .hero .lead {
+    text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+
+   .btn-primary {
+    background-color: #eee !important;
+    color: #0C4F86 !important;
+    border: none;
+  }
+  .btn-primary:hover {
+    background-color: #0C4F86 !important;
+    color: #eee !important;
+  }
+  
+ 
+  .features .card {
+    border-radius: 0.5rem;
+  }
+  
+ 
+  

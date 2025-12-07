@@ -1,0 +1,143 @@
+/* Blue Gradient Background */
+body.adminpanel,body.manage-users,body.host-verify {
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    color: #fff;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Management Cards */
+  .management-card {
+    background-color: rgba(255, 255, 255, 0.15);
+    border: none;
+    border-radius: 8px;
+  }
+  .management-card .card-title {
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+  
+  /* Custom btn-light override */
+  .btn.btn-light {
+    background-color: rgba(255,255,255,0.8) !important;
+    color: #092F4E !important;
+    border: none !important;
+  }
+  .btn.btn-light:hover {
+    background-color: #092F4E !important;
+    color: #fff !important;
+  }
+
+
+/* -------------------------------------------------------------manegment for user----------------------- */
+/* Center container and limit width */
+.manage-users-container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  /* Card around table */
+  .manage-users-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 8px;
+  }
+  
+  /* Table header styling */
+  .manage-users-card table thead th {
+    background-color: #092F4E;
+    color: #fff;
+    border: none;
+  }
+  
+  /* Table row border removal */
+  .manage-users-card table tbody tr {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Action Delete button style */
+  .btn-delete {
+    background-color: #092F4E;
+    color: #fff;
+    border: none;
+  }
+  .btn-delete:hover {
+    background-color: #0C4F86;
+  }
+  
+  /* Back button styling */
+  .btn-back {
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #092F4E;
+    border: none;
+    padding: 0.5rem 1.5rem;
+  }
+  .btn-back:hover {
+    background-color: #092F4E;
+    color: #fff;
+  }
+
+
+  /* ------------------------------------------------------------------verify host/adminearning/reportmanegment-------------------------- */
+    
+  h1{
+    color: #eee;
+  }
+  /* Container limits width */
+  .request-container {
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+  /* Header card styling */
+  .header-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 8px;
+  }
+  
+  /* Individual request cards */
+  .request-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 8px;
+  }
+  
+  /* Links inside card */
+  .request-card a {
+    color: #092F4E;
+    text-decoration: underline;
+  }
+  
+  /* Button overrides */
+  .btn-success {
+    background-color: #28a745;
+    border: none;
+  }
+  .btn-danger {
+    background-color: #dc3545;
+    border: none;
+  }
+  
+  /* Back button styling */
+  .btn-back {
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #092F4E;
+    border: none;
+    padding: 0.5rem 1.5rem;
+  }
+  .btn-back:hover {
+    background-color: #092F4E;
+    color: #fff;
+  }
+  
+  /* Ensure cards and buttons respond */
+  @media (max-width: 576px) {
+    .request-card .btn {
+      width: 100%;
+      margin-bottom: 0.5rem;
+    }
+  }
+  

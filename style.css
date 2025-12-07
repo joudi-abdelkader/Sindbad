@@ -1,0 +1,38 @@
+/* Blue Gradient Background and Basic Styling */
+body.landing-page {
+    background: linear-gradient(to right, #0C4F86, #92C2D8);
+    color: #eee;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Ensure content starts below the fixed navbar */
+  .content-wrapper {
+    padding-top: 80px; /* Adjust to match navbar height */
+  }
+  
+  /* Headings & Text */
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+  
+  p.lead {
+    font-size: 1.2rem;
+    color: #ccc;
+  }
+  
+  /* Large Button Styling (optional overrides) */
+  .btn.btn-primary {
+    border: none !important;
+    background-color: #eee !important;
+    color: #0C4F86 !important;
+  }
+  
+  .btn.btn-primary:hover {
+    background-color: #0C4F86 !important;
+    color: #eee !important;
+  }
+  
